@@ -1,0 +1,1 @@
+Welcome to the LineageOS-GApps wiki! Here you will be taught everything about this project. I started this as a easier way to install LineageOS without having to stress about installing GApps. If you have experience with custom roms, you can just download it from the website for this project which I actually haven't made lol.
